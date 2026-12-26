@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Single Shot – a level for you</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#fff1e0;background:#16100b}h1{color:#ffa033}h2{margin-top:2em}a{color:#ffc066}body{text-align:center;padding-top:12vh}img{border-radius:28px;width:128px}.b{display:block;max-width:320px;margin:16px auto;padding:16px;border-radius:18px;background:#f08019;color:#1a0f05;font-weight:700;text-decoration:none;font-size:1.1em}.c{background:#3a2a1c;color:#ffe6c4}code{word-break:break-all;color:#ffc066}</style></head><body>
+<img src="icon.jpg" alt=""><h1>Single Shot</h1><p id="t">Someone built a level for you. Can you solve it with one shot?</p>
+<a class="b" id="o">Open the level</a><a class="b c" href="https://play.google.com/store/apps/details?id=com.maximasoft.singleshot">Get the game on Google Play</a><p><small id="h">Or enter this code in the level editor:</small><br><code id="c"></code></p>
+<script>
+var code=location.hash.slice(1).replace(/[^A-Za-z0-9_-]/g,'').slice(0,2000),p='com.maximasoft.singleshot';
+document.getElementById('c').textContent=code;
+document.getElementById('o').href='intent://level/'+code+'#Intent;scheme=singleshot;package='+p+';S.browser_fallback_url='+encodeURIComponent('https://play.google.com/store/apps/details?id='+p)+';end';
+if((navigator.language||'').slice(0,2)=='tr'){document.documentElement.lang='tr';document.querySelector('h1').textContent='Tek Atış';document.getElementById('t').textContent='Biri senin için bir bölüm kurdu. Tek atışta çözebilir misin?';document.getElementById('o').textContent='Bölümü aç';document.querySelector('.c').textContent='Oyunu Google Play\'den al';document.getElementById('h').textContent='Ya da bu kodu bölüm editöründe gir:'}
+</script></body></html>
